@@ -1,0 +1,14 @@
+[
+    {
+        "product": "молоко молокія",
+        "price": 100.0,
+        "count": 5,
+        "payment": "cash"
+    },
+    {
+        "product": "молоко молокія",
+        "price": 100.0,
+        "count": 4,
+        "payment": "card"
+    }
+]
