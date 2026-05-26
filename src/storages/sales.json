@@ -10,5 +10,11 @@
         "price": 100.0,
         "count": 4,
         "payment": "card"
+    },
+    {
+        "product": "хліб галицький ",
+        "price": 55.0,
+        "count": 4,
+        "payment": "cash"
     }
 ]
